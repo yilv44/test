@@ -1,1 +1,2 @@
 测试 Git 连接
+VERSION =2
